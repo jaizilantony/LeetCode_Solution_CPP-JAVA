@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0039-combination-sum) |
+| [0045-jump-game-ii](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0055-jump-game) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0118-pascals-triangle) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/0055-jump-game) |
 | [1323-maximum-69-number](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/1323-maximum-69-number) |
 | [2027-minimum-moves-to-convert-string](https://github.com/jaizilantony/LeetCode_Solution_CPP/tree/master/2027-minimum-moves-to-convert-string) |
